@@ -1,0 +1,6 @@
+-keep class io.kortex.** { *; }
+-keep interface io.kortex.** { *; }
+-keepclassmembers class io.kortex.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
